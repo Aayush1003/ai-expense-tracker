@@ -1,0 +1,27 @@
+# Compiled class files
+*.class
+target/
+build/
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Env files
+.env
+.env.local
